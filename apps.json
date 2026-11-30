@@ -1,5 +1,19 @@
 [
       {
+  "name": "🔥 PHOENIX TV Pro",
+  "icon": "images/phoenix-tv-pro-256.png",
+  "color": "#F57C00",
+  "url": "https://devuploads.com/otub59lk94kv",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#171717,#B71C1C,#FF8F00)",
+  "category": "Live TV",
+  "version": "5.9",
+  "size": "69.7 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-11-30",
+  "activated": true
+},
+      {
     "name": "AYA TV",
     "icon": "images/aya_tv.png",
     "color": "#C62828",
