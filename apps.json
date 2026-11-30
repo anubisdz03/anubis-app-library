@@ -1,5 +1,19 @@
 [
       {
+  "name": "🚀 FCTV33",
+  "icon": "images/fctv.png",
+  "color": "#FFD600",
+  "url": "https://devuploads.com/f254nw0kl1jx",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#080808,#FFD600)",
+  "category": "Live TV",
+  "version": "33.0",
+  "size": "15.0 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-11-30",
+  "activated": true
+},
+      {
     "name": "🚀 3AYLATNA TV",
     "icon": "images/3aylatna-tv.png",
     "url": "https://devuploads.com/qmiujxl43b39",
