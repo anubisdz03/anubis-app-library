@@ -1,4 +1,18 @@
 [ 
+          {
+    "name": "Wecima",
+    "icon": "images/Wecima.png",
+    "color": "#4A6CF7",
+    "url": "https://devuploads.com/uv721xlfh3zq",
+    "badge": "new",
+    "bg": "linear-gradient(135deg,#1A237E,#4A6CF7)",
+    "category": "Movies & Series",
+    "version": "3.1",
+    "size": "72.0 MB",
+    "developer": "ANUBIS by B.Nacereddine",
+    "updated": "16 Aug 2026",
+    "activated": true
+  },
          {
     "name": "GO TV MAX",
     "icon": "images/GO_TV_MAX.png",
@@ -1179,20 +1193,6 @@
     "updated": "16 Aug 2026",
     "username": "premium",
     "password": "premium1",
-    "activated": true
-  },
-  {
-    "name": "Wecima",
-    "icon": "images/Wecima.png",
-    "color": "#4A6CF7",
-    "url": "https://devuploads.com/pbcu1ls8vbq6",
-    "badge": "new",
-    "bg": "linear-gradient(135deg,#1A237E,#4A6CF7)",
-    "category": "Movies & Series",
-    "version": "3.1",
-    "size": "72.0 MB",
-    "developer": "ANUBIS by B.Nacereddine",
-    "updated": "16 Aug 2026",
     "activated": true
   },
   {
