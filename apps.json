@@ -1,5 +1,19 @@
 [ 
           {
+  "name": "🚀 BAGHDAD TV",
+  "icon": "images/Baghdad TV.png",
+  "color": "#0B3DCC",
+  "url": "https://devuploads.com/vv01xwkevjjl",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#061044,#123DCC,#D71920)",
+  "category": "Live TV",
+  "version": "6.3",
+  "size": "11.3 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-02",
+  "activated": true
+},
+          {
     "name": "Wecima",
     "icon": "images/Wecima.png",
     "color": "#4A6CF7",
