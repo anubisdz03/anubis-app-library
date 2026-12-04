@@ -1,5 +1,19 @@
 [
           {
+  "name": "🚀 ANNES IPTV",
+  "icon": "images/annes_iptv_.png",
+  "color": "#00A8A8",
+  "url": "https://devuploads.com/phvndata6nrn",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#061A20,#00A8A8)",
+  "category": "Live TV",
+  "version": "2.1",
+  "size": "39.1 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-04",
+  "activated": true
+},
+          {
   "name": "🚀 MS TV",
   "icon": "images/ms_tv_icon_256x256.png",
   "color": "#1565C0",
