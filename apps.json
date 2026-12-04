@@ -1,5 +1,19 @@
 [
           {
+  "name": "💎 DIAMOND IPTV",
+  "icon": "images/diamond_iptv.png",
+  "color": "#00BFFF",
+  "url": "https://devuploads.com/pjkymp5kcozh",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#06152B,#00BFFF)",
+  "category": "Live TV",
+  "version": "1.0",
+  "size": "31.4 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-04",
+  "activated": true
+},
+          {
   "name": "🚀 ANNES IPTV",
   "icon": "images/annes_iptv_.png",
   "color": "#00A8A8",
