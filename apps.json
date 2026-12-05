@@ -1,4 +1,18 @@
 [
+         {
+  "name": "💎 BAGHDAD TV",
+  "icon": "images/baghdad_1_icon_256x256.png",
+  "color": "#0B3DCC",
+  "url": "https://devuploads.com/7zlpsxgrcs18",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#061044,#123DCC,#D71920)",
+  "category": "Live TV",
+  "version": "3.9",
+  "size": "38.1 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-05",
+  "activated": true
+},
           {
   "name": "💎 DIAMOND IPTV",
   "icon": "images/diamond_iptv.png",
