@@ -70,6 +70,20 @@
   "updated": "2026-12-04",
   "activated": true
 },
+         {
+  "name": "🦂 SCORPION OTT PRO",
+  "icon": "images/scorpion_ott_pro_icon_256x256.png",
+  "color": "#E53935",
+  "url": "https://devuploads.com/04oaw0og1l4h",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#100608,#8B0000,#E53935)",
+  "category": "Live TV",
+  "version": "3.1",
+  "size": "33.8 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-05",
+  "activated": true
+},
 {
   "name": "🚀 YACINE TV",
   "icon": "images/yacine_tv.png",
