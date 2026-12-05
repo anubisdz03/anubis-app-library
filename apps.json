@@ -42,6 +42,20 @@
   "updated": "2026-12-04",
   "activated": true
 },
+         {
+  "name": "📺 ALAMMNA PLUS",
+  "icon": "images/alammna_plus_icon_256x256.png",
+  "color": "#1565C0",
+  "url": "https://devuploads.com/h7r69z7qlfq2",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#07152E,#1565C0,#00A8A8)",
+  "category": "Live TV",
+  "version": "4.1",
+  "size": "12.5 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-05",
+  "activated": true
+},
           {
   "name": "🚀 ANNES IPTV",
   "icon": "images/annes_iptv_.png",
