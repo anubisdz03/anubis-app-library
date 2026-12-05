@@ -13,6 +13,21 @@
   "updated": "2026-12-05",
   "activated": true
 },
+         {
+  "name": "📺 MS TV",
+  "icon": "images/Premium MS TV Cinematic Logo.png",
+  "color": "#1565C0",
+  "url": "https://devuploads.com/1dp7dsz8i05l",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#07152E,#1565C0)",
+  "category": "Live TV",
+  "version": "2.0",
+  "size": "8.6 MB",
+  "password": "1111 أو 2222 أو 3333 أو 4444",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-05",
+  "activated": true
+},
           {
   "name": "💎 DIAMOND IPTV",
   "icon": "images/diamond_iptv.png",
