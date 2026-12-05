@@ -56,20 +56,6 @@
   "updated": "2026-12-04",
   "activated": true
 },
-          {
-  "name": "🚀 MS TV",
-  "icon": "images/ms_tv_icon_256x256.png",
-  "color": "#1565C0",
-  "url": "https://devuploads.com/1dp7dsz8i05l",
-  "badge": "live",
-  "bg": "linear-gradient(135deg,#07152E,#1565C0)",
-  "category": "Live TV",
-  "version": "3.1",
-  "size": "8.6 MB",
-  "developer": "ANUBIS by B.Nacereddine",
-  "updated": "2026-12-04",
-  "activated": true
-},
          {
   "name": "🦂 SCORPION OTT PRO",
   "icon": "images/scorpion_ott_pro_icon_256x256.png",
