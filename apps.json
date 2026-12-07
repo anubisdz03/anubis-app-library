@@ -1,5 +1,19 @@
 [
           {
+  "name": "📺 BEST TV",
+  "icon": "images/BEST TV.png",
+  "color": "#1565C0",
+  "url": "https://devuploads.com/p50uz5z66e34",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#07152E,#1565C0,#00A8A8)",
+  "category": "Live TV",
+  "version": "9.8",
+  "size": "34.3 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-07",
+  "activated": true
+},
+          {
     "name": "✨ REEZEN",
     "icon": "images/reezen.png",
     "color": "#301030",
