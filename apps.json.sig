@@ -2,5 +2,5 @@
   "format": "ANUBIS-CATALOG-SIGNATURE-V1",
   "algorithm": "Ed25519",
   "key_id": "34ada0f989c397c34ce2d005b3720719bd811763405b4a45dc995a24e2893a58",
-  "signature": "S5+5lE8fCAbOYMC8mp7d0/upk6lBRxy91ELT6gxfbRLqk7hPW8yMQo7FTFZ2xoDIIFbEq6DJMrLAnMSkiViMDQ=="
+  "signature": "dfoxiOFLcqN9oHPcotcwMte/HRql+S+BNOsCrBRqc243UARlTVzErXaicizftv2V3xFebrCeHKomNfux2JcFCA=="
 }
