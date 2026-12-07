@@ -1,5 +1,19 @@
 [
           {
+  "name": "🌟 Sirius TV",
+  "icon": "images/Sirius TV.png",
+  "color": "#673AB7",
+  "url": "https://zdrive.to/gXeGO5dX3Aa7",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#120B2E,#4527A0,#9575CD)",
+  "category": "Live TV",
+  "version": "4.2",
+  "size": "14.69 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-07",
+  "activated": true
+},
+          {
   "name": "📺 BEST TV",
   "icon": "images/BEST TV.png",
   "color": "#1565C0",
