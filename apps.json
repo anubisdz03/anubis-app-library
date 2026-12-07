@@ -1,4 +1,18 @@
 [
+          {
+    "name": "✨ REEZEN",
+    "icon": "images/reezen.png",
+    "color": "#301030",
+    "url": "https://devuploads.com/n0edxm0tr5q9",
+    "badge": "new",
+    "bg": "linear-gradient(135deg,#301030,#a14ec9)",
+    "category": "Live TV",
+    "version": "2.0",
+    "size": "29.0 MB",
+    "developer": "ANUBIS by B.Nacereddine",
+    "updated": "2026-12-07",
+    "activated": true
+  },
          {
   "name": "💎 BAGHDAD TV",
   "icon": "images/baghdad_1_icon_256x256.png",
@@ -280,20 +294,6 @@
   "updated": "2026-11-24",
   "activated": true
 },
-   {
-    "name": "✨ REEZEN",
-    "icon": "images/reezen.png",
-    "color": "#301030",
-    "url": "https://devuploads.com/70sm9fvivspt",
-    "badge": "new",
-    "bg": "linear-gradient(135deg,#301030,#a14ec9)",
-    "category": "Live TV",
-    "version": "2.0",
-    "size": "29.0 MB",
-    "developer": "ANUBIS by B.Nacereddine",
-    "updated": "2026-11-23",
-    "activated": true
-  },
    {
   "name": "🚀 STRONG X",
   "icon": "images/Strong_x .png",
