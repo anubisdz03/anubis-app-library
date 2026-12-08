@@ -1,16 +1,30 @@
 [
           {
-  "name": "🌟 Sirius TV",
-  "icon": "images/Sirius TV.png",
-  "color": "#673AB7",
-  "url": "https://devuploads.com/pw3a66fa5g7d",
+  "name": "📺 BEOUT TV",
+  "icon": "images/BEOUT_TV_.png",
+  "color": "#00A86B",
+  "url": "https://devuploads.com/ec2m1g5lugrr",
   "badge": "live",
-  "bg": "linear-gradient(135deg,#120B2E,#4527A0,#9575CD)",
+  "bg": "linear-gradient(135deg,#061B16,#008F62,#00C98D)",
   "category": "Live TV",
-  "version": "4.2",
-  "size": "14.69 MB",
+  "version": "4.0",
+  "size": "14.8 MB",
   "developer": "ANUBIS by B.Nacereddine",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
+  "activated": true
+},
+          {
+  "name": "📺 PARKY TV",
+  "icon": "images/Parky.png",
+  "color": "#1976D2",
+  "url": "https://devuploads.com/vwx5qpci2ri5",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#07152E,#1976D2,#00BCD4)",
+  "category": "Live TV",
+  "version": "3.1",
+  "size": "23.1 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-08",
   "activated": true
 },
           {
