@@ -1,5 +1,19 @@
 [
           {
+  "name": "📺 IRAQ MAX PRO",
+  "icon": "images/iraq max pro.png",
+  "color": "#E50914",
+  "url": "https://devuploads.com/raeon99gtaua",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #3A0808 100%)",
+  "category": "Live TV",
+  "version": "3.1",
+  "size": "17.7 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-11",
+  "activated": true
+},
+          {
     "name": "PrimeTV.OTT",
     "icon": "images/PrimeTV.OTT.png",
     "color": "#E50914",
