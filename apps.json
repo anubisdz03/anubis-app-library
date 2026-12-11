@@ -1,5 +1,19 @@
 [
           {
+  "name": "📺 MAX PLAY",
+  "icon": "images/Max play.png",
+  "color": "#2196F3",
+  "url": "https://devuploads.com/dka4acdnlp6f",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #102B50 100%)",
+  "category": "Live TV",
+  "version": "22.8",
+  "size": "10.5 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-11",
+  "activated": true
+},
+          {
   "name": "📺 IRAQ MAX PRO",
   "icon": "images/iraq max pro.png",
   "color": "#E50914",
