@@ -1,5 +1,19 @@
 [
           {
+  "name": "📺 DARYA PLUS",
+  "icon": "images/darya plus.png",
+  "color": "#16A085",
+  "url": "https://devuploads.com/zkwknhwsr701",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #073B35 100%)",
+  "category": "Live TV",
+  "version": "3.1",
+  "size": "18.0 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-12",
+  "activated": true
+},
+          {
   "name": "🎬 PLUSAR TV",
   "icon": "images/plusar tv.png",
   "color": "#8E44AD",
