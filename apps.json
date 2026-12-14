@@ -1,5 +1,19 @@
 [
-             {
+   {
+    "name": "📺 OZ LIVE TV",
+    "icon": "images/OzTV_3.5.8_.png",
+    "color": "#8e24aa",
+    "url": "https://devuploads.com/3zer85gbow9i",
+    "badge": "hot",
+    "bg": "linear-gradient(135deg,#8e24aa,#ec407a)",
+    "category": "Live TV",
+    "version": "3.5.8",
+    "size": "20.5 MB",
+    "developer": "ANUBIS by B.Nacereddine",
+    "updated": "2026-12-14",
+    "activated": true
+  },
+        { 
     "name": "🚀 3AYLATNA TV",
     "icon": "images/3aylatna-tv.png",
     "url": "https://devuploads.com/xb4dgzw65zsr",
@@ -1056,20 +1070,6 @@
     "size": "59.6 MB",
     "developer": "ANUBIS by B.Nacereddine",
     "updated": "2026-09-28",
-    "activated": true
-  },
-  {
-    "name": "📺 OZ LIVE TV",
-    "icon": "images/OzTV_3.5.8_.png",
-    "color": "#8e24aa",
-    "url": "https://devuploads.com/v8kkmj3n25um",
-    "badge": "hot",
-    "bg": "linear-gradient(135deg,#8e24aa,#ec407a)",
-    "category": "Live TV",
-    "version": "3.5.8",
-    "size": "20.5 MB",
-    "developer": "ANUBIS by B.Nacereddine",
-    "updated": "11 Jul 2026",
     "activated": true
   },
   {
