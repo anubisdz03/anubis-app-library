@@ -1,4 +1,16 @@
 [
+             {
+    "name": "🚀 3AYLATNA TV",
+    "icon": "images/3aylatna-tv.png",
+    "url": "https://devuploads.com/xb4dgzw65zsr",
+    "badge": "live",
+    "category": "Live TV",
+    "version": "3.1",
+    "size": "15.8 MB",
+    "developer": "ANUBIS by B.Nacereddine",
+    "updated": "2026-12-14",
+    "activated": true
+  },
            
    {
   "name": "🚀 EXO TV",
@@ -325,18 +337,6 @@
   "updated": "2026-11-30",
   "activated": true
 },
-      {
-    "name": "🚀 3AYLATNA TV",
-    "icon": "images/3aylatna-tv.png",
-    "url": "https://devuploads.com/qmiujxl43b39",
-    "badge": "live",
-    "category": "Live TV",
-    "version": "3.1",
-    "size": "15.8 MB",
-    "developer": "ANUBIS by B.Nacereddine",
-    "updated": "2026-11-30",
-    "activated": true
-  },
       {
   "name": "🔥 PHOENIX TV Pro",
   "icon": "images/phoenix-tv-pro-256.png",
