@@ -1,5 +1,47 @@
 [
    {
+  "name": "📺 SAIF TV",
+  "icon": "images/SAIF_TV.png",
+  "color": "#D9D9D9",
+  "url": "https://devuploads.com/aktjazyv5cnf",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #303030 100%)",
+  "category": "Live TV",
+  "version": "2.0",
+  "size": "5.1 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-18",
+  "activated": true
+},
+{
+  "name": "📺 WIKED LIVE",
+  "icon": "images/Wiked_Live.png",
+  "color": "#FFFFFF",
+  "url": "https://devuploads.com/cgyp6rs3cmlf",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #292929 100%)",
+  "category": "Live TV",
+  "version": "3.1",
+  "size": "13.2 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-18",
+  "activated": true
+},
+{
+  "name": "📺 VELOX",
+  "icon": "images/VeloxTV.png",
+  "color": "#F58220",
+  "url": "https://devuploads.com/yo3ak6ozz0k2",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #002B40 0%, #090909 100%)",
+  "category": "Live TV",
+  "version": "3.1",
+  "size": "31.9 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-18",
+  "activated": true
+},
+   {
     "name": "📺 OZ LIVE TV",
     "icon": "images/OzTV_3.5.8_.png",
     "color": "#8e24aa",
