@@ -27,20 +27,6 @@
   "updated": "2026-12-18",
   "activated": true
 },
-{
-  "name": "📺 VELOX",
-  "icon": "images/VeloxTV.png",
-  "color": "#F58220",
-  "url": "https://devuploads.com/yo3ak6ozz0k2",
-  "badge": "live",
-  "bg": "linear-gradient(135deg, #002B40 0%, #090909 100%)",
-  "category": "Live TV",
-  "version": "3.1",
-  "size": "31.9 MB",
-  "developer": "ANUBIS by B.Nacereddine",
-  "updated": "2026-12-18",
-  "activated": true
-},
    {
     "name": "📺 OZ LIVE TV",
     "icon": "images/OzTV_3.5.8_.png",
