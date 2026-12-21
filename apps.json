@@ -1,5 +1,19 @@
 [
    {
+  "name": "💎 DIAMOND IPTV",
+  "icon": "images/diamond_iptv.png",
+  "color": "#00BFFF",
+  "url": "https://devuploads.com/71ksmbrbikzj",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#06152B,#00BFFF)",
+  "category": "Live TV",
+  "version": "1.0",
+  "size": "31.4 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-04",
+  "activated": true
+},
+   {
   "name": "📺 SAIF TV",
   "icon": "images/SAIF_TV.png",
   "color": "#D9D9D9",
@@ -236,20 +250,6 @@
   "password": "1111 أو 2222 أو 3333 أو 4444",
   "developer": "ANUBIS by B.Nacereddine",
   "updated": "2026-12-05",
-  "activated": true
-},
-          {
-  "name": "💎 DIAMOND IPTV",
-  "icon": "images/diamond_iptv.png",
-  "color": "#00BFFF",
-  "url": "https://devuploads.com/pjkymp5kcozh",
-  "badge": "live",
-  "bg": "linear-gradient(135deg,#06152B,#00BFFF)",
-  "category": "Live TV",
-  "version": "1.0",
-  "size": "31.4 MB",
-  "developer": "ANUBIS by B.Nacereddine",
-  "updated": "2026-12-04",
   "activated": true
 },
          {
