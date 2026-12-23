@@ -1,5 +1,19 @@
 [
             {
+  "name": "📺 XVISION TV",
+  "icon": "images/xvision tv.png",
+  "color": "#3498DB",
+  "url": "https://devuploads.com/p167fufnes7d",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #102D50 100%)",
+  "category": "Live TV",
+  "version": "2.0",
+  "size": "18.5 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-23",
+  "activated": true
+},
+            {
   "name": "📺 RIYO TV",
   "icon": "images/Riyo_TV.png",
   "color": "#E67E22",
