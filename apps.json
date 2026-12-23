@@ -1,4 +1,18 @@
 [
+      {
+  "name": "🚀 EXO TV",
+  "icon": "images/Exo tv.png",
+  "color": "#00B8D9",
+  "url": "https://devuploads.com/g1j98pwap19k",
+  "badge": "live",
+  "bg": "linear-gradient(135deg,#061522,#00B8D9)",
+  "category": "Live TV",
+  "version": "1.1",
+  "size": "4.1 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-23",
+  "activated": true
+},
    {
     "name": "GO TV MAX",
     "icon": "images/GO_TV_MAX.png",
@@ -81,21 +95,6 @@
     "updated": "2026-12-14",
     "activated": true
   },
-           
-   {
-  "name": "🚀 EXO TV",
-  "icon": "images/Exo tv.png",
-  "color": "#00B8D9",
-  "url": "https://devuploads.com/h0f1cq6lwtzn",
-  "badge": "live",
-  "bg": "linear-gradient(135deg,#061522,#00B8D9)",
-  "category": "Live TV",
-  "version": "1.1",
-  "size": "4.1 MB",
-  "developer": "ANUBIS by B.Nacereddine",
-  "updated": "2026-12-13",
-  "activated": true
-},
            {
     "name": "🚀 AIRMAX TV",
     "code": "New Code : 1062817221",
