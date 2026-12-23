@@ -1,5 +1,19 @@
 [
       {
+  "name": "📺 ZISOLAY TV",
+  "icon": "images/zisolaytv.png",
+  "color": "#16A085",
+  "url": "https://devuploads.com/d60kibgjx0tj",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #073B35 100%)",
+  "category": "Live TV",
+  "version": "2.1",
+  "size": "11.1 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-23",
+  "activated": true
+},
+      {
   "name": "📺 RIYO TV",
   "icon": "images/Riyo_TV.png",
   "color": "#E67E22",
