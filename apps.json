@@ -1,5 +1,19 @@
 [
-            {
+       {
+    "name": "🚀 MOVIE BOX TV",
+    "icon": "images/movie-box-tv.png",
+    "color": "#00C6FF",
+    "url": "https://devuploads.com/jes7rq3u22gy",
+    "badge": "hot",
+    "bg": "#07131C",
+    "category": "Movies & Series",
+    "version": "1.0",
+    "size": "39.8 MB",
+    "developer": "ANUBIS by B.Nacereddine",
+    "updated": "2026-11-17",
+    "activated": true
+  },
+     {
   "name": "📺 XVISION TV",
   "icon": "images/xvision tv.png",
   "color": "#3498DB",
@@ -13,7 +27,7 @@
   "updated": "2026-12-23",
   "activated": true
 },
-            {
+     {
   "name": "📺 RIYO TV",
   "icon": "images/Riyo_TV.png",
   "color": "#E67E22",
@@ -27,7 +41,7 @@
   "updated": "2026-12-23",
   "activated": true
 },
-{
+     {
   "name": "📺 AKO TV",
   "icon": "images/AKO_TV.png",
   "color": "#2980B9",
@@ -55,7 +69,7 @@
   "updated": "2026-12-23",
   "activated": true
 },
-   {
+       {
     "name": "GO TV MAX",
     "icon": "images/GO_TV_MAX.png",
     "color": "#00FF00",
@@ -657,20 +671,6 @@
     "size": "66.10 MB",
     "developer": "ANUBIS by B.Nacereddine",
     "updated": "2026-11-18",
-    "activated": true
-  },
-  {
-    "name": "🚀 MOVIE BOX TV",
-    "icon": "images/movie-box-tv.png",
-    "color": "#00C6FF",
-    "url": "https://devuploads.com/w6lqipzkv6wg",
-    "badge": "hot",
-    "bg": "#07131C",
-    "category": "Movies & Series",
-    "version": "1.0",
-    "size": "39.8 MB",
-    "developer": "ANUBIS by B.Nacereddine",
-    "updated": "2026-11-17",
     "activated": true
   },
   {
