@@ -1,19 +1,5 @@
 [
-      {
-  "name": "📺 ZISOLAY TV",
-  "icon": "images/zisolaytv.png",
-  "color": "#16A085",
-  "url": "https://devuploads.com/d60kibgjx0tj",
-  "badge": "live",
-  "bg": "linear-gradient(135deg, #090909 0%, #073B35 100%)",
-  "category": "Live TV",
-  "version": "2.1",
-  "size": "11.1 MB",
-  "developer": "ANUBIS by B.Nacereddine",
-  "updated": "2026-12-23",
-  "activated": true
-},
-      {
+            {
   "name": "📺 RIYO TV",
   "icon": "images/Riyo_TV.png",
   "color": "#E67E22",
@@ -66,9 +52,37 @@
     "version": "2.0",
     "size": "89.1 MB",
     "developer": "ANUBIS by B.Nacereddine",
-    "updated": "2026-12-22",
+    "updated": "2026-12-23",
     "activated": true
   }, 
+      {
+  "name": "📺 OSTORA",
+  "icon": "images/ostora.png",
+  "color": "#D4AF37",
+  "url": "https://devuploads.com/ykfsbhoewcof",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #493B0B 100%)",
+  "category": "Live TV",
+  "version": "7.1",
+  "size": "10.2 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-23",
+  "activated": true
+},
+      {
+  "name": "📺 ZISOLAY TV",
+  "icon": "images/zisolaytv.png",
+  "color": "#16A085",
+  "url": "https://devuploads.com/d60kibgjx0tj",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #073B35 100%)",
+  "category": "Live TV",
+  "version": "2.1",
+  "size": "11.1 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-23",
+  "activated": true
+},
    {
   "name": "💎 DIAMOND IPTV",
   "icon": "images/diamond_iptv.png",
