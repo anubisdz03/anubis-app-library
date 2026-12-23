@@ -1,5 +1,33 @@
 [
       {
+  "name": "📺 RIYO TV",
+  "icon": "images/Riyo_TV.png",
+  "color": "#E67E22",
+  "url": "https://devuploads.com/0velq43q2ngi",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #45250B 100%)",
+  "category": "Live TV",
+  "version": "3.2",
+  "size": "78.7 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-23",
+  "activated": true
+},
+{
+  "name": "📺 AKO TV",
+  "icon": "images/AKO_TV.png",
+  "color": "#2980B9",
+  "url": "https://devuploads.com/577j1sugg5qn",
+  "badge": "live",
+  "bg": "linear-gradient(135deg, #090909 0%, #102D4A 100%)",
+  "category": "Live TV",
+  "version": "3.2",
+  "size": "10.6 MB",
+  "developer": "ANUBIS by B.Nacereddine",
+  "updated": "2026-12-23",
+  "activated": true
+},
+      {
   "name": "🚀 EXO TV",
   "icon": "images/Exo tv.png",
   "color": "#00B8D9",
