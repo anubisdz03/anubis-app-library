@@ -1,4 +1,19 @@
 [
+         {
+    "name": "🚀 AIRMAX TV",
+    "code": "New Code : 5201991677",
+    "icon": "images/airmax.png",
+    "color": "#1a1040",
+    "url": "https://devuploads.com/s4bskrw9gec0",
+    "badge": "live",
+    "bg": "linear-gradient(135deg,#1a1040,#3b1d8a)",
+    "category": "Live TV",
+    "version": "4.2.1",
+    "size": "11.6 MB",
+    "developer": "ANUBIS by B.Nacereddine",
+    "updated": "2026-12-28",
+    "activated": true
+  },
        {
     "name": "🚀 MOVIE BOX TV",
     "icon": "images/movie-box-tv.png",
@@ -177,21 +192,6 @@
     "size": "15.8 MB",
     "developer": "ANUBIS by B.Nacereddine",
     "updated": "2026-12-14",
-    "activated": true
-  },
-           {
-    "name": "🚀 AIRMAX TV",
-    "code": "New Code : 1062817221",
-    "icon": "images/airmax.png",
-    "color": "#1a1040",
-    "url": "https://devuploads.com/s4bskrw9gec0",
-    "badge": "live",
-    "bg": "linear-gradient(135deg,#1a1040,#3b1d8a)",
-    "category": "Live TV",
-    "version": "4.2.1",
-    "size": "11.6 MB",
-    "developer": "ANUBIS by B.Nacereddine",
-    "updated": "2026-11-23",
     "activated": true
   },
           {
