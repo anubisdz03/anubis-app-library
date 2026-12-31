@@ -1,10 +1,10 @@
 [
   {
-    "name": "📺 YORI TV",
+    "name": "Yori tv",
     "icon": "images/Yori tv.png",
     "color": "#00C6FF",
     "url": "https://devuploads.com/5617i0jb1dul",
-    "badge": "LIVE",
+    "badge": "hot",
     "bg": "#07131C",
     "category": "Live TV",
     "version": "2.7",
@@ -15,11 +15,11 @@
     "code": "1989"
   },
   {
-    "name": "🐯 TIGER OTT",
+    "name": "Tiger ott",
     "icon": "images/Tiger ott.png",
     "color": "#FF9F1C",
     "url": "https://devuploads.com/rzloeo9grl7z",
-    "badge": "LIVE",
+    "badge": "hot",
     "bg": "#1A1007",
     "category": "Live TV",
     "version": "3.0",
@@ -29,11 +29,11 @@
     "activated": true
   },
   {
-    "name": "🌅 HORIZON",
+    "name": "Horizon",
     "icon": "images/Horizon.png",
     "color": "#8B5CF6",
     "url": "https://devuploads.com/w5rs1fzdk1pj",
-    "badge": "LIVE",
+    "badge": "hot",
     "bg": "#100B20",
     "category": "Live TV",
     "version": "2.1",
@@ -43,11 +43,11 @@
     "activated": true
   },
   {
-    "name": "⚡ PROMAX TV",
+    "name": "promax.tv",
     "icon": "images/promax.tv.png",
     "color": "#00E676",
     "url": "https://devuploads.com/ipr8qo3beyyk",
-    "badge": "LIVE",
+    "badge": "hot",
     "bg": "#071A12",
     "category": "Live TV",
     "version": "2.0",
@@ -55,7 +55,7 @@
     "developer": "ANUBIS by B.Nacereddine",
     "updated": "2026-12-31",
     "activated": true
-   },
+  },
          {
     "name": "🚀 AIRMAX TV",
     "code": "New Code : 5201991677",
