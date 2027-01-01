@@ -13,7 +13,7 @@
   <a href="https://anubisdz03.github.io/anubis-app-library/">🌐 Official Website</a> ·
   <a href="https://t.me/AnubisDZTech">📱 Telegram</a> ·
   <a href="https://www.youtube.com/@ANUBIS_dz_tech">▶️ YouTube</a> ·
-  <a href="https://www.facebook.com/Anubis.dz.Tech">📘 Facebook</a>
+  <a href="https://www.facebook.com/Anubis.dz.tech2">📘 Facebook</a>
 </p>
 
 ---
@@ -133,4 +133,4 @@ You may **not** copy, modify, redistribute, or use this project commercially wit
 |----------|------|
 | Telegram | [t.me/AnubisDZTech](https://t.me/AnubisDZTech) |
 | YouTube  | [youtube.com/@ANUBIS_dz_tech](https://www.youtube.com/@ANUBIS_dz_tech) |
-| Facebook | [facebook.com/Anubis.dz.Tech](https://www.facebook.com/Anubis.dz.Tech) |
+| Facebook | [facebook.com/Anubis.dz.Tech](https://www.facebook.com/Anubis.dz.tech2) |
